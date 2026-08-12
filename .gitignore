@@ -1,0 +1,17 @@
+# Ignore build folders
+target/
+node_modules/
+__pycache__/
+.pytest_cache/
+
+# Ignore local environment variables (security)
+.env
+
+# Ignore generated test reports and screenshots
+reports/
+screenshots/
+*.log
+
+# Ignore IDE settings
+.vscode/
+.idea/
