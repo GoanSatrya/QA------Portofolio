@@ -7,9 +7,7 @@ __pycache__/
 # Ignore local environment variables (security)
 .env
 
-# Ignore generated test reports and screenshots
-reports/
-screenshots/
+# Ignore log files
 *.log
 
 # Ignore IDE settings
